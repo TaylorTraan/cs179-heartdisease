@@ -1,0 +1,4 @@
+experiment,feature_set_name,features,accuracy,precision,recall,f1,train_time_s,predict_time_s,failed_inferences
+feature_selection,all_features,"age,sex,cp,trestbps,chol,fbs,restecg,thalach,exang,oldpeak,slope,ca,thal",0.5166666666666667,0.49122807017543857,1.0,0.6588235294117647,10.63187916700008,0.02365820800059737,0
+feature_selection,key_medical,"age,cp,trestbps,chol,thalach,exang,oldpeak",0.5666666666666667,0.5227272727272727,0.8214285714285714,0.6388888888888888,0.022843624999950407,0.011137708000205748,0
+feature_selection,reduced_risk_factor,"age,sex,trestbps,chol",0.5666666666666667,0.53125,0.6071428571428571,0.5666666666666667,0.008985166000456957,0.009651208999457594,0

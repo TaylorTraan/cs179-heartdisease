@@ -1,0 +1,66 @@
+You are coding a CS179 machine learning project in Python on macOS.
+
+Project goal:
+Build and evaluate a Bayesian Network classifier for heart disease prediction using the UCI Heart Disease Dataset.
+
+Coding style:
+- Keep the code simple, readable, and appropriate for a university class project.
+- Prioritize correctness and clear experiment outputs over unnecessary abstraction.
+- Use small, focused functions.
+- Add comments explaining major steps.
+- Avoid overly complex object-oriented design unless necessary.
+- Use reproducible random seeds, especially random_state=42.
+- Save all experiment outputs automatically.
+
+Environment:
+- Assume macOS.
+- Use Python 3.
+- Use a virtual environment named .venv.
+- Use requirements.txt for dependencies.
+
+Dataset:
+- Use ucimlrepo to fetch UCI dataset id=45.
+- Convert the target variable num into a binary heart_disease label:
+  - 0 means no heart disease.
+  - 1 means heart disease present, from original num values 1, 2, 3, or 4.
+- Use the 13 standard input features from the UCI Heart Disease dataset.
+
+Preprocessing:
+- Handle missing values clearly.
+- Drop rows with missing values unless there is a simple reason to impute.
+- Discretize continuous variables before fitting the Bayesian Network.
+- Make sure all Bayesian Network variables are discrete/categorical before fitting.
+
+Bayesian Network:
+- Use pgmpy.
+- Prefer BayesianEstimator with smoothing if possible.
+- If BayesianEstimator causes compatibility issues, use MaximumLikelihoodEstimator.
+- Keep all graph structures acyclic.
+- Make sure model columns match the train/test DataFrames.
+
+Experiments:
+The project must run three experiments:
+1. Training data size experiment
+2. Network structure comparison
+3. Feature selection comparison
+
+Evaluation:
+- Use accuracy, precision, recall, F1 score, confusion matrix, training time, and prediction time.
+- Use zero_division=0 for precision, recall, and F1.
+- Save results as CSV files in outputs/tables.
+- Save figures as PNG files in outputs/figures.
+- Save a short written summary in report_notes/results_summary.md.
+
+Plots:
+- Generate Bayesian Network structure diagrams.
+- Generate training-size performance line chart.
+- Generate network-structure comparison bar chart.
+- Generate feature-selection comparison bar chart.
+- Generate confusion matrix heatmap for the best model.
+
+Robustness:
+- If pgmpy inference fails for a row because of unseen states or evidence mismatch, use a documented fallback prediction strategy.
+- Do not silently ignore failed predictions.
+- Print a final summary when main.py finishes.
+
+Do not change the project goal. Do not replace the Bayesian Network with another model.

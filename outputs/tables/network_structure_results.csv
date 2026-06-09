@@ -1,0 +1,4 @@
+experiment,model_name,features,accuracy,precision,recall,f1,train_time_s,predict_time_s,failed_inferences
+network_structure,baseline,"age,sex,cp,trestbps,chol,fbs,restecg,thalach,exang,oldpeak,slope,ca,thal",0.5166666666666667,0.49122807017543857,1.0,0.6588235294117647,12.158457791999354,0.02426195799944253,0
+network_structure,manual_dependency,"age,sex,cp,trestbps,chol,fbs,restecg,thalach,exang,oldpeak,slope,ca,thal",0.5833333333333334,0.5283018867924528,1.0,0.691358024691358,0.6598732909997125,0.01738829199985048,0
+network_structure,reduced,"age,sex,cp,trestbps,chol,thalach,exang,oldpeak,ca,thal",0.5333333333333333,0.5,0.9642857142857143,0.6585365853658537,0.32699241699992854,0.014657458999863593,0
